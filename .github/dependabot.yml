@@ -1,0 +1,18 @@
+# Weekly version updates. The site has no package dependencies, so the only
+# ecosystem is GitHub Actions. Security updates are a separate repository setting
+# (Settings > Advanced Security) and are not held back by the schedule or cooldown.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions-version:
+        applies-to: version-updates
+        patterns: ["*"]
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
