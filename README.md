@@ -1,6 +1,6 @@
 # artwaresolutions.org
 
-Marketing website for [Artware Solutions LLC](https://artwaresolutions.org), a company that builds software for entrepreneurs.
+Marketing website for [Artware Solutions LLC](https://artwaresolutions.org), a small software company.
 
 - **Artware CMS**: an art gallery management system
 - **Checkmate Prep**: a chess game coach
@@ -15,9 +15,11 @@ It is a plain static site (HTML + CSS, no build step, no dependencies).
 | `index.html` | The single-page site (hero, products, about, contact) |
 | `styles.css` | All styling; brand colors are CSS variables at the top |
 | `404.html` | Page served by GitHub Pages for unknown URLs |
-| `assets/logo.svg` | Official logo (vector, transparent background) |
-| `assets/logo.png` | PNG logo, used for social sharing previews |
-| `assets/favicon.png` | Favicon / touch icon |
+| `assets/logo.svg` | Official logo, symbol and name (vector, transparent background) |
+| `assets/logo-tagline.svg` | Logo with the tagline (vector, transparent background) |
+| `assets/logo.png` | 1200×630 PNG with the tagline, used for social sharing previews |
+| `assets/favicon.svg` | Favicon (adapts to dark mode) |
+| `assets/favicon.png` | PNG favicon fallback / touch icon |
 | `.well-known/did.json`, `.well-known/did-configuration.json` | DID (`did:web:artwaresolutions.org`) documents |
 | `CNAME` | Custom domain for GitHub Pages |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is (no Jekyll) |
@@ -43,7 +45,7 @@ The site is served by GitHub Pages straight from the root of the `main` branch (
 ## Brand
 
 - Blue `#21409A`, orange `#F5821F`, on a white background
-- Tagline: *Solutions for the art world*
-- The logo lettering is set in Handel Gothic and Bank Gothic (outlined in `assets/logo.svg`).
-- Site typefaces are loaded from Adobe Fonts via the web project stylesheet `https://use.typekit.net/wpv5rvp.css` (the font files are not in the repo; the domains must be listed in that Adobe project): Bank Gothic (`bank-gothic-bt`, 500) for headings, Handel Gothic (`handel-gothic`, 300/700) for eyebrow/tag labels and buttons; system font for body text.
+- Tagline: *Software, artfully done*
+- The logo lettering is set in Handel Gothic and Bank Gothic (outlined in `assets/logo-tagline.svg`).
+- Site typefaces are loaded from Adobe Fonts via the web project stylesheet `https://use.typekit.net/wpv5rvp.css` (the font files are not in the repo; the domains must be listed in that Adobe project): Bank Gothic (`bank-gothic-bt`, 500) for headings, Handel Gothic (`handel-gothic`, 300/700) for tag labels and buttons; system font for body text.
 - Contact: info@artwaresolutions.org
