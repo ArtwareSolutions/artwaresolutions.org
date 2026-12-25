@@ -36,6 +36,10 @@ Then open <http://localhost:8000>. Opening `index.html` directly in a browser al
 
 The site is served by GitHub Pages straight from the root of the `main` branch (Settings → Pages → *Deploy from a branch*). Merging to `main` publishes it within a minute or two.
 
+### Changing the stylesheet, logo or icons
+
+Cloudflare and browsers cache these files for up to 4 hours. When you change one, update its `?v=` number (the date, e.g. `?v=20261225`) wherever it is linked in `index.html` and `404.html`, so visitors get the new file straight away.
+
 ## Do not remove
 
 - **`CNAME`**: removing it breaks the custom domain.
