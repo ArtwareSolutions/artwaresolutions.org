@@ -4,6 +4,7 @@ Marketing website for [Artware Solutions LLC](https://artwaresolutions.org), a c
 
 - **Artware CMS**: an art gallery management system
 - **Checkmate Prep**: a chess game coach
+- **Hey Newton**: an AI assistant for boat owners ([heynewton.app](https://heynewton.app/))
 
 It is a plain static site (HTML + CSS, no build step, no dependencies).
 
