@@ -66,6 +66,7 @@ h2 { font-size: clamp(26px, 4vw, 36px); margin: 0 0 12px; letter-spacing: -.01em
 }
 .card.cms { --accent: var(--orange); --accent-text: var(--orange-dark); }
 .card.chess { --accent: var(--blue); --accent-text: var(--blue); }
+.card.boat { --accent: #0f766e; --accent-text: #0f766e; }
 .tag { color: var(--accent-text); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .card h3 { margin: 6px 0 10px; font-size: 26px; }
 .card p { color: var(--muted); margin: 0 0 18px; }
