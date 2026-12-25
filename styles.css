@@ -52,7 +52,7 @@ nav a:hover { color: var(--blue); }
 section { padding: 72px 0; }
 section.alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
 h2 { font-size: clamp(26px, 4vw, 36px); margin: 0 0 12px; letter-spacing: -.01em; color: var(--blue); }
-.lead { color: var(--muted); max-width: 680px; margin: 0 0 40px; }
+.lead { color: var(--muted); max-width: 860px; margin: 0 0 40px; }
 
 .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
 .card {
