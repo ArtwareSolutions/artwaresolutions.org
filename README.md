@@ -40,6 +40,11 @@ The site is served by GitHub Pages straight from the root of the `main` branch (
 
 Cloudflare and browsers cache these files for up to 4 hours. When you change one, update its `?v=` number (the date, e.g. `?v=20261225`) wherever it is linked in `index.html` and `404.html`, so visitors get the new file straight away.
 
+## Checks and Dependabot
+
+- `.github/workflows/checks.yml` runs on every pull request and on `main`: required files, JSON and local links, plus (on pull requests) a review for dependencies with known vulnerabilities.
+- `.github/dependabot.yml` opens weekly pull requests for GitHub Actions updates. Security fix pull requests also need *Dependabot alerts* and *Dependabot security updates* turned on in Settings → Advanced Security.
+
 ## Do not remove
 
 - **`CNAME`**: removing it breaks the custom domain.
